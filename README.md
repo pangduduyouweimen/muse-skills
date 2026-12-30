@@ -15,6 +15,8 @@
 | novel_anti_ai_polish | 小说去AI味体检与精修，本地脚本零依赖 | mahaonanStart/novel-anti-ai-polish |
 | story_deslop | 网文去AI味润色规则 | czx290/oh-story-codex |
 | muse_hot_dance_director | 热舞短片导演：构图锁死、五锚点、节拍时间轴、抽帧验收 | jiajinchen211320-alt/muse-hot-dance-director |
+| muse_real_person | 真人感视频配方：皮肤瑕疵、眼神弧线、碎发、手机成像感，治塑料感 | lonely-dance-lab/muse-real-person-skill |
+| pose_gallery | 姿势/服装/人像参考库（标准系）：1439姿势、3224服装、1499人像，远程MCP ai-pose-gallery.anhao.app/mcp | anhao/ai-pose-gallery-zh |
 | character_video_publishing | 大肥鱼角色视频生成与发布流程（自建） | 自建 |
 | xianyu_shop_automation | 闲鱼店铺自动化（自建，目前暂停） | 自建 |
 
